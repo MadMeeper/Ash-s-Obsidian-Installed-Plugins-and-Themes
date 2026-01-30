@@ -1,10 +1,11 @@
 # Ash's Obsidian Installed Plugins and Themes
 A list of plugins, themes, and snippets that I use
-# Installed Plugins and Themes
 
 ## Community Plugins
 
-Checkmarks indicate that they're active in use across multiple vaults
+Checkmarks indicate that are active in use across multiple of my vaults.
+
+> Download this text as a .md file and add it to your vault - each of the plugins are linked to Obsidian's internal plugin shop, so all you should have to do is click the link while in obsidian to use it.
 
 - [ ] **[Advanced Canvas](obsidian://show-plugin?id=advanced-canvas)**- More Canvas options
 - [x] **[Audo Embed](obsidian://show-plugin?id=auto-embed)** - Automatically formats links in markdown instead of iframe
@@ -89,10 +90,16 @@ tabletomarkdown.com/convert-spreadsheet-to-markdown
 ## Good Snippets
 
 [ITS Snippets](https://github.com/SlRvb/Obsidian--ITS-Theme/tree/main/Snippets)
+
 [MCL Multi Column](https://github.com/efemkay/obsidian-modular-css-layout)
+
 [Handa's Obsidian Banner Snippet](https://github.com/HandaArchitect/obsidian-banner-snippet)
+
 [SailKiteV's Snippets and Demos](https://github.com/sailKiteV/Obsidian-Snippets-and-Demos)
 - [Tabs In Obsidian](https://github.com/sailKiteV/Obsidian-Snippets-and-Demos/tree/main/TabsInObsidian) - Requires [Meta Bind](obsidian://show-plugin?id=obsidian-meta-bind-plugin)
+
 [Custom Callouts](https://help.obsidian.md/callouts#Customize%20callouts) - Requires you to make a custom one but its very simple and flexible
+
 [Canvas Optimizer](https://forum.obsidian.md/t/canvas-sluggish-performance-issue-when-multiple-nodes-enter-exit-the-view/68609) - Find it in the thread and make your own css file
+
 [Media Grid Snippet](https://github.com/zremboldt/obsidian-media-grid/blob/main/media-grid-snippet.css) - Needs [Contextual Typography](obsidian://show-plugin?id=obsidian-contextual-typography)
