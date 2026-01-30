@@ -74,17 +74,29 @@ https://www.patreon.com/posts/complete-noob-to-67310539
 tabletomarkdown.com/convert-spreadsheet-to-markdown
 
 ## Nice Themes
-[ITS Theme](https://github.com/SlRvb/Obsidian--ITS-Theme) -  [Alternate Themes](https://github.com/SlRvb/Obsidian--ITS-Theme/blob/main/Guide/Alternate-Themes.md)
+[ITS Theme](https://github.com/SlRvb/Obsidian--ITS-Theme) 
+-  [Alternate Themes](https://github.com/SlRvb/Obsidian--ITS-Theme/blob/main/Guide/Alternate-Themes.md)
+
 [Encore](https://github.com/carbonateb/obsidian-encore-theme)
+
 [Border](https://github.com/Akifyss/obsidian-border)
+
 [AnuPpuccin](https://github.com/AnubisNekhet/AnuPpuccin)
+
 [Prism](https://github.com/damiankorcz/Prism-Theme)
+
 [Cupertino](https://github.com/aaaaalexis/obsidian-cupertino)
+
 [Fancy A Story](https://github.com/ElsaTam/obsidian-fancy-a-story)
+
 [Halcyon](https://github.com/dbarenholz/halcyon-obsidian)
+
 [Lagom](https://github.com/LeslyeCream/Lagom-Obsidian-Theme)
+
 [Minimal Edge](https://github.com/Elhary/Obsidian-Minimal-Edge)
+
 [Prime](https://github.com/rivea0/obsidian-prime)
+
 [Underwater](https://github.com/Seniblue/Underwater)
 
 ## Good Snippets
